@@ -1,6 +1,6 @@
 Welcome to the readTobiiGlasses wiki!
 
-Usage:
+Batch script usage (reads data and outputs all statistics, by default):
 
     python.exe readTobiiGlasses.py [pathToSettings.xml]
 
