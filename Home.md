@@ -10,4 +10,4 @@ Instructions:
 
 Batch script usage (reads data and outputs all statistics, by default):
 
-    python.exe ReadTobiiGlasses.py [pathToSettings.xml]
+    python.exe ReadTobiiGlasses.py [--settings=<path-To-Settings.xml>]
